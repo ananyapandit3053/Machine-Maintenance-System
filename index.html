@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Machine Maintenance System - Grinder</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;cursor:default}
+body{font-family:"Segoe UI",Arial,sans-serif;background:#f3f5f8;color:#1f2a37;font-size:14px}
+header{background:#14385c;color:#fff;height:56px;display:flex;align-items:center;gap:14px;padding:0 20px;position:fixed;top:0;left:0;right:0;z-index:5}
+.logo{width:32px;height:32px;border-radius:50%;background:#fff;color:#14385c;font-weight:700;display:grid;place-items:center}
+header h1{font-size:18px;font-weight:600}
+nav{background:#14385c;width:190px;position:fixed;top:56px;bottom:0;left:0;padding:16px 12px}
+nav div{color:#fff;padding:10px 12px;border-radius:5px;margin-bottom:6px;font-size:13px}
+nav div.active{background:#3d6a99}
+main{margin:56px 0 0 190px;padding:28px}
+h2{font-size:22px;color:#14385c}
+.sub{color:#6b7684;font-size:13px;margin:4px 0 20px}
+.card{background:#fff;border-radius:8px;padding:20px;box-shadow:0 1px 3px rgba(0,0,0,.08);margin-bottom:20px}
+.card h3{font-size:15px;color:#14385c;border-bottom:1px solid #e5e9ef;padding-bottom:10px;margin-bottom:14px}
+.top{display:flex;justify-content:space-between;align-items:center}
+.top strong{font-size:16px}
+.badge{background:#e3edf8;color:#14385c;font-weight:600;font-size:12px;padding:6px 12px;border-radius:4px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:20px}
+.grid .card{margin-bottom:0}
+.row{margin-bottom:10px;line-height:1.5}
+.row b{font-weight:600}
+.tag{display:inline-block;font-size:11px;padding:2px 9px;border-radius:10px;background:#fdecc8;color:#8a5a00;font-weight:600}
+.hist{display:flex;justify-content:space-between;background:#f6f7f9;border-radius:4px;padding:10px 12px;margin-bottom:8px;color:#b23b3b;font-weight:600;font-size:13px}
+.hist span{color:#6b7684;font-weight:400;font-size:12px}
+.btn{display:inline-block;background:#14385c;color:#fff;border-radius:4px;padding:8px 14px;font-size:12px;margin-top:6px}
+@media(max-width:800px){nav{position:static;width:100%;display:flex;flex-wrap:wrap;gap:4px;margin-top:56px}nav div{margin:0}main{margin:0;padding:16px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="logo">M</div><h1>Machine Maintenance System</h1></header>
+
+<nav>
+  <div class="active">Home</div>
+  <div>Machine Details</div>
+  <div>Maintenance History</div>
+  <div>Maintenance Details</div>
+  <div>Schedules</div>
+  <div>Reported Problems</div>
+</nav>
+
+<main>
+  <h2>Welcome to Dashboard</h2>
+  <p class="sub">Monitor your machines and manage their maintenance activities.</p>
+
+  <div class="card top"><strong>Type of Machine: Grinder Machine</strong><span class="badge">Model ID: GM-001</span></div>
+
+  <div class="grid">
+    <div class="card"><h3>Maintenance Dates</h3>
+      <div class="row"><b>Last Maintenance:</b> 01-12-2026</div>
+      <div class="row"><b>Scheduled Maintenance:</b> 28-12-2026</div>
+      <div class="row"><b>Maintenance Status:</b> <span class="tag">Upcoming</span></div>
+    </div>
+    <div class="card"><h3>Machine Information</h3>
+      <div class="row"><b>Machine Model ID:</b> GM-001</div>
+      <div class="row"><b>Type:</b> Grinder Machine</div>
+      <div class="row"><b>Manufacturer:</b> ABC Industries</div>
+      <div class="row"><b>Installation Date:</b> 10-01-2025</div>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card"><h3>Machine History</h3>
+      <div class="hist">Wheel Imbalance <span>15-11-2026</span></div>
+      <div class="hist">Coolant Leakage <span>20-11-2026</span></div>
+      <div class="hist">Spindle Bearing Wear <span>25-11-2026</span></div>
+      <div class="hist">Electrical Fault <span>01-12-2026</span></div>
+    </div>
+    <div class="card"><h3>Maintenance Schedules</h3>
+      <div class="row"><b>Next Maintenance:</b> 28-12-2026</div>
+      <div class="row"><b>Maintenance Type:</b> Preventive Maintenance</div>
+      <div class="row"><b>Machine:</b> GM-001</div>
+      <span class="btn">View Schedule</span>
+    </div>
+  </div>
+
+  <div class="card"><h3>Reported Problems</h3>
+    <div class="row"><b>Machine ID:</b> GM-001</div>
+    <div class="row"><b>Reported Issue:</b> Excessive wheel vibration</div>
+    <div class="row"><b>Status:</b> <span class="tag">Pending Inspection</span></div>
+    <span class="btn">Report a Problem</span>
+  </div>
+</main>
+</body>
+</html>
